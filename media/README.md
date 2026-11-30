@@ -1,0 +1,1 @@
+Add the five photos and four MP4 videos described in the root README to this folder. This file keeps the empty media directory present in GitHub; replace it with your own files named photo-1.jpg through photo-5.jpg and video-1.mp4 through video-4.mp4.
